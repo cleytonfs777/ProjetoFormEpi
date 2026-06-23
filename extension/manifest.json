@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "CBMMG - Controle de EPIs",
+  "version": "2.0.0",
+  "description": "Formulário de controle de EPIs integrado à intranet do CBMMG.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://sua-api.exemplo.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://intranet.bombeiros.mg.gov.br/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Configurar Controle de EPIs"
+  }
+}

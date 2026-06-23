@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br"><head><meta charset="utf-8" />
+<style>
+body{font-family:system-ui,sans-serif;width:300px;padding:14px}
+label{display:block;font-size:12px;margin-top:10px;color:#333}
+input{width:100%;padding:6px;margin-top:3px;box-sizing:border-box}
+button{margin-top:12px;width:100%;padding:8px;background:#b71c1c;color:#fff;border:0;border-radius:4px;cursor:pointer}
+.ok{color:#2e7d32;font-size:12px;margin-top:8px}
+</style></head><body>
+<h3 style="margin:0">Controle de EPIs</h3>
+<label>URL da API<input id="apiUrl" placeholder="https://sua-api.exemplo.com" /></label>
+<label>Secret code<input id="secret" type="password" /></label>
+<button id="save">Salvar</button>
+<div id="msg" class="ok"></div>
+<script src="popup.js"></script>
+</body></html>
